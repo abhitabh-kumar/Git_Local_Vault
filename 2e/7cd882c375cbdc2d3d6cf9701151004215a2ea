@@ -1,0 +1,67 @@
+gradlew
+  s_741b17ecf14e94::t_9f7d50649b1fd5 1-148
+src/main/kotlin/com/gitlocalvault/LocalChangeTreeNode.kt
+  s_741b17ecf14e94::t_e6755e614efed7 1-32
+src/main/kotlin/com/gitlocalvault/LocalChangesContentProvider.kt
+  s_741b17ecf14e94::t_b81a22f49ef620 1-27
+src/main/kotlin/com/gitlocalvault/LocalChangesIcons.kt
+  s_741b17ecf14e94::t_3843d9664a4128 1-21
+src/main/kotlin/com/gitlocalvault/LocalChangesPanel.kt
+  s_741b17ecf14e94::t_f352b9fed67403 1-171
+src/main/kotlin/com/gitlocalvault/LocalChangesRefreshCoordinator.kt
+  s_741b17ecf14e94::t_1365e829ee054d 1-57
+src/main/kotlin/com/gitlocalvault/LocalChangesToolbar.kt
+  s_741b17ecf14e94::t_8054dbe7a37f55 1-34
+src/main/kotlin/com/gitlocalvault/LocalChangesTree.kt
+  s_741b17ecf14e94::t_f4fe86d63f6ae9 1-150
+src/main/kotlin/com/gitlocalvault/YourChangesDisplayNameSupplier.kt
+  s_741b17ecf14e94::t_2f9868aa23962c 1-8
+src/main/kotlin/com/gitlocalvault/actions/CopyPathAction.kt
+  s_741b17ecf14e94::t_a26ee0148ca5c7 1-17
+src/main/kotlin/com/gitlocalvault/actions/LocalChangesPopupMenu.kt
+  s_741b17ecf14e94::t_eef86aa19e6666 1-112
+src/main/kotlin/com/gitlocalvault/actions/MarkSkipWorktreeAction.kt
+  s_741b17ecf14e94::t_f3bd04f76cafcf 1-22
+src/main/kotlin/com/gitlocalvault/actions/MarkSkipWorktreeFromVcsAction.kt
+  s_741b17ecf14e94::t_290f9e0ff0ad80 1-39
+src/main/kotlin/com/gitlocalvault/actions/OpenFileAction.kt
+  s_741b17ecf14e94::t_e3fdaf924fbd09 1-14
+src/main/kotlin/com/gitlocalvault/actions/RemoveSkipWorktreeAction.kt
+  s_741b17ecf14e94::t_612529f8b81d8e 1-22
+src/main/kotlin/com/gitlocalvault/actions/RemoveSkipWorktreeFromVcsAction.kt
+  s_741b17ecf14e94::t_817abbd36d9068 1-39
+src/main/kotlin/com/gitlocalvault/actions/ShowDiffAction.kt
+  s_741b17ecf14e94::t_dcec2b0bc0720b 1-15
+src/main/kotlin/com/gitlocalvault/actions/VcsSkipWorktreeActionUtil.kt
+  s_741b17ecf14e94::t_0d24ac2faa7490 1-31
+src/main/kotlin/com/gitlocalvault/git/GitCommandResult.kt
+  s_741b17ecf14e94::t_d0dc56f498f751 1-18
+src/main/kotlin/com/gitlocalvault/git/GitRepositoryInfo.kt
+  s_741b17ecf14e94::t_9615b4c50fa559 1-6
+src/main/kotlin/com/gitlocalvault/git/GitService.kt
+  s_741b17ecf14e94::t_6adcceb69fe6cd 1-317
+src/main/kotlin/com/gitlocalvault/git/GitStatusParser.kt
+  s_741b17ecf14e94::t_3c4f4b9ef9867c 1-142
+src/main/kotlin/com/gitlocalvault/model/LocalChange.kt
+  s_741b17ecf14e94::t_87ecb1d00aaf30 1-32
+src/main/resources/META-INF/plugin.xml
+  s_741b17ecf14e94::t_3fe429385e9fb4 1-44
+src/test/kotlin/com/gitlocalvault/git/GitStatusParserTest.kt
+  s_741b17ecf14e94::t_724f55a24018b7 1-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "2e7cd882c375cbdc2d3d6cf9701151004215a2ea",
+  "prompts": {},
+  "sessions": {
+    "s_741b17ecf14e94": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6c30218c-3988-467b-a317-8d0206b12439",
+        "model": "composer-2.5"
+      },
+      "human_author": "Abhitabh Kumar Pandey <abhitabh.pandey@abhitabh.pandey>"
+    }
+  }
+}

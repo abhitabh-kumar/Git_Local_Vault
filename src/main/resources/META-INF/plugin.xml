@@ -1,0 +1,44 @@
+<idea-plugin>
+  <id>com.gitlocalvault</id>
+  <name>Git Local Vault</name>
+  <vendor email="support@gitlocalvault.dev" url="https://github.com/gitlocalvault/git-local-vault">Git Local Vault</vendor>
+
+  <description><![CDATA[
+    Adds a dedicated <b>Your Changes</b> tab in the Version Control / Commit area for viewing local working-tree files
+    that may not appear in IntelliJ's normal Git Changes view, including files marked with
+    <code>git update-index --skip-worktree</code>, untracked files, staged changes, and modified files.
+  ]]></description>
+
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.modules.vcs</depends>
+  <depends>Git4Idea</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <notificationGroup id="Git Local Vault" displayType="BALLOON"/>
+    <changesViewContent
+        tabName="your-changes"
+        className="com.gitlocalvault.LocalChangesContentProvider"
+        displayNameSupplierClassName="com.gitlocalvault.YourChangesDisplayNameSupplier"
+        preloaderClassName="com.gitlocalvault.LocalChangesPreloader"
+        isInCommitToolWindow="true"/>
+    <projectService
+        serviceImplementation="com.gitlocalvault.git.GitService"/>
+  </extensions>
+
+  <actions>
+    <action id="GitLocalVault.MarkSkipWorktree.Vcs"
+            class="com.gitlocalvault.actions.MarkSkipWorktreeFromVcsAction"
+            text="Mark as Skip Worktree"
+            description="Run git update-index --skip-worktree on selected file(s)">
+      <add-to-group group-id="ChangesViewPopupMenu" anchor="after" relative-to-action="Diff.ShowDiff"/>
+      <add-to-group group-id="Git.ContextMenu" anchor="after" relative-to-action="Git.FileActions"/>
+    </action>
+    <action id="GitLocalVault.RemoveSkipWorktree.Vcs"
+            class="com.gitlocalvault.actions.RemoveSkipWorktreeFromVcsAction"
+            text="Remove Skip Worktree"
+            description="Run git update-index --no-skip-worktree on selected file(s)">
+      <add-to-group group-id="ChangesViewPopupMenu" anchor="after" relative-to-action="GitLocalVault.MarkSkipWorktree.Vcs"/>
+      <add-to-group group-id="Git.ContextMenu" anchor="after" relative-to-action="GitLocalVault.MarkSkipWorktree.Vcs"/>
+    </action>
+  </actions>
+</idea-plugin>
